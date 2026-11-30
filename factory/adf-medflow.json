@@ -1,0 +1,12 @@
+{
+	"name": "adf-medflow",
+	"properties": {
+		"globalParameters": {
+			"email_recepient": {
+				"type": "string",
+				"value": "ashutoshbaramkule@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
