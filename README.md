@@ -2,7 +2,7 @@
 
 Metadata-driven data ingestion and orchestration for a healthcare lakehouse on Azure.
 
-This repository holds the **Azure Data Factory** artifacts. The transformation notebooks live in the companion repo: [medflow-databricks](https://github.com/<your-username>/medflow-databricks).
+This repository holds the **Azure Data Factory** artifacts. The transformation notebooks live in the companion repo: [medflow-databricks]([https://github.com/<your-username>/medflow-databricks](https://github.com/AshuBaramkule/-medflow-adb-repo.git)).
 
 ## About
 
